@@ -66,7 +66,11 @@ def read_soil_card(file_bytes, mime_type):
         if response.status_code == 429:
             return _reject("Gemini daily or per-minute limit reached. Try again later.")
         if not response.is_success:
-            return _reject(f"Gemini error (HTTP {response.status_code}).")
+            try:
+                detail = str(response.json().get("error", {}).get("message", ""))[:160]
+            except Exception:
+                detail = ""
+            return _reject(f"Gemini error (HTTP {response.status_code}). {detail}".strip())
         data = json.loads(response.json()["candidates"][0]["content"]["parts"][0]["text"])
     except Exception as exc:
         return _reject(f"Could not read the card ({type(exc).__name__}). Try again.")
