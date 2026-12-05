@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROW2GAIN - Crop Advisory System</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232F7D4F'%3E%3Cpath d='M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12A10 10 0 0 1 12 2z'/%3E%3Cpath fill='%23FFFFFF' d='M12 6v12M12 12c2.5-2.5 5.5-2.5 7 0M12 15c-2.5-2.5-5.5-2.5-7 0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- App Layout Grid -->
+  <div class="app-layout">
+
+    <!-- ============================================================== -->
+    <!-- SIDEBAR NAVIGATION                                             -->
+    <!-- ============================================================== -->
+    <aside class="app-sidebar" aria-label="Main Navigation">
+      <div class="sidebar-header">
+        <a href="#dashboard" class="sidebar-brand">
+          <div class="brand-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12A10 10 0 0 1 12 2z"></path>
+              <path d="M12 6v12"></path>
+              <path d="M12 12c2.5-2.5 5.5-2.5 7 0"></path>
+              <path d="M12 15c-2.5-2.5-5.5-2.5-7 0"></path>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">GROW2GAIN</span>
+            <span class="brand-subtitle">Crop Advisory</span>
+          </div>
+        </a>
+        <button class="sidebar-toggle-btn" id="sidebar-toggle-btn" aria-label="Collapse sidebar" title="Collapse sidebar" aria-expanded="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navigation Links (4 kept pages) -->
+      <nav class="sidebar-nav">
+        <a href="#dashboard" class="nav-item active" data-hash="#dashboard" title="Dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span class="nav-label">Dashboard</span>
+        </a>
+
+        <a href="#farms" class="nav-item" data-hash="#farms" title="My Farms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span class="nav-label">My Farms</span>
+        </a>
+
+        <a href="#advisory" class="nav-item" data-hash="#advisory" title="Crop Advisory">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="nav-label">Crop Advisory</span>
+        </a>
+
+        <a href="#soil" class="nav-item" data-hash="#soil" title="Soil Card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 2v7.31a2 2 0 0 1-.59 1.41L4.7 15.43a4 4 0 0 0 2.83 6.83h9a4 4 0 0 0 2.83-6.83l-4.71-4.71a2 2 0 0 1-.59-1.41V2"></path>
+            <line x1="8" y1="2" x2="16" y2="2"></line>
+            <line x1="9" y1="12" x2="15" y2="12"></line>
+          </svg>
+          <span class="nav-label">Soil Card</span>
+        </a>
+
+        <a href="#income" class="nav-item" data-hash="#income" title="Income">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="1" x2="12" y2="23"></line>
+            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+          <span class="nav-label">Income</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Mobile Drawer Dark Overlay -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- ============================================================== -->
+    <!-- APP MAIN: TOP BAR & CONTENT CONTAINER                          -->
+    <!-- ============================================================== -->
+    <div class="app-main">
+
+      <!-- Compact Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <h1 class="page-title" id="page-title">Dashboard</h1>
+        </div>
+
+        <div class="topbar-right">
+          <div class="farm-badge" id="topbar-farm-badge" title="No active farm profile selected">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Welcome</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="content-container">
+
+        <!-- Shared "Select a Farm" Banner for Advisory, Soil, and Income -->
+        <div id="shared-no-farm" class="empty-state-box" style="display: none;">
+          <div class="empty-state-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h4 style="margin: 0 0 6px 0; color: var(--text);">Select or register a farm first</h4>
+          <p style="margin: 0 0 18px 0; font-size: 13.5px;">Choose an existing farm from My Farms or register a new plot to use Crop Advisory, Soil Card, and Income.</p>
+          <a href="#farms" class="btn btn-primary">
+            <span>Go to My Farms</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Shared Active Farm Header Card for Advisory, Soil, and Income -->
+        <div id="shared-farm-card" class="card" style="display: none; margin-bottom: 20px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="pill pill-success" style="font-size: 11px;">Active Farm</span>
+            <h3 id="shared-farm-name" style="margin: 0; font-size: 18px;">--</h3>
+          </div>
+          <p id="shared-farm-meta" style="margin: 4px 0 0 0; font-size: 13px; color: var(--muted);">--</p>
+        </div>
+
+        <!-- ============================================================== -->
+        <!-- DASHBOARD (#dashboard)                                         -->
+        <!-- ============================================================== -->
+        <section id="dashboard" class="page-view active" aria-labelledby="dash-greeting">
+          <div class="dashboard-hero">
+            <div class="hero-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+              </svg>
+              <span>Agricultural Decision Support</span>
+            </div>
+            <h2 id="dash-greeting" class="hero-greeting">Welcome</h2>
+            <p class="hero-subtitle">
+              Get precision crop recommendations powered by dual machine learning models, live weather tracking, and automated Soil Health Card extraction.
+            </p>
+          </div>
+
+          <div class="dashboard-section">
+            <div class="section-header">
+              <h3 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>Quick Access Tools</span>
+              </h3>
+              <p class="section-subtitle">Direct access to farm records, crop advisory, and soil card analysis.</p>
+            </div>
+
+            <div class="tools-grid">
+              <!-- Tool 1: My Farms -->
+              <div class="tool-card">
+                <div class="tool-card-icon tool-icon-farms" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                  </svg>
+                </div>
+                <div class="tool-card-body">
+                  <h4 class="tool-card-title">My Farms</h4>
+                  <p class="tool-card-desc">Register farm plots, manage locations, and switch active farms.</p>
+                </div>
+                <div class="tool-card-footer">
+                  <a href="#farms" class="btn btn-secondary tool-btn">
+                    <span>Open</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Tool 2: Crop Advisory -->
+              <div class="tool-card">
+                <div class="tool-card-icon tool-icon-advisory" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                  </svg>
+                </div>
+                <div class="tool-card-body">
+                  <h4 class="tool-card-title">Crop Advisory</h4>
+                  <p class="tool-card-desc">Recommendations from live district weather and saved soil card values.</p>
+                </div>
+                <div class="tool-card-footer">
+                  <a href="#advisory" class="btn btn-secondary tool-btn">
+                    <span>Open</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Tool 3: Soil Card -->
+              <div class="tool-card">
+                <div class="tool-card-icon tool-icon-soil" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 2v7.31a2 2 0 0 1-.59 1.41L4.7 15.43a4 4 0 0 0 2.83 6.83h9a4 4 0 0 0 2.83-6.83l-4.71-4.71a2 2 0 0 1-.59-1.41V2"></path>
+                    <line x1="8" y1="2" x2="16" y2="2"></line>
+                    <line x1="9" y1="12" x2="15" y2="12"></line>
+                  </svg>
+                </div>
+                <div class="tool-card-body">
+                  <h4 class="tool-card-title">Soil Card</h4>
+                  <p class="tool-card-desc">Upload Soil Health Cards (PDF/PNG/JPEG) for automated N, P, K, pH extraction and 7-feature AI.</p>
+                </div>
+                <div class="tool-card-footer">
+                  <a href="#soil" class="btn btn-secondary tool-btn">
+                    <span>Open</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Tool 4: Income -->
+              <div class="tool-card">
+                <div class="tool-card-icon tool-icon-advisory" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                  </svg>
+                </div>
+                <div class="tool-card-body">
+                  <h4 class="tool-card-title">Income</h4>
+                  <p class="tool-card-desc">Estimate gross income for your top 3 recommended crops using live mandi prices and historical yields.</p>
+                </div>
+                <div class="tool-card-footer">
+                  <a href="#income" class="btn btn-secondary tool-btn">
+                    <span>Open</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- MY FARMS (#farms)                                              -->
+        <!-- ============================================================== -->
+        <section id="farms" class="page-view" aria-labelledby="farms-heading">
+          <div class="page-header">
+            <h2 id="farms-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Farm Management &amp; Registered Holdings</span>
+            </h2>
+            <p>Register multiple agricultural plots using the district centre for weather to power personalized crop recommendations.</p>
+          </div>
+
+          <div>
+            <div class="farm-subtabs" role="tablist">
+              <button class="subtab-btn active" id="tab-btn-register" role="tab" aria-selected="true" aria-controls="panel-register">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                  <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                </svg>
+                <span id="tab-register-label">Register Farm</span>
+              </button>
+              <button class="subtab-btn" id="tab-btn-holdings" role="tab" aria-selected="false" aria-controls="panel-holdings">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>Registered Holdings</span>
+                <span class="subtab-badge" id="holdings-count-badge">0</span>
+              </button>
+            </div>
+
+            <!-- SUBTAB PANEL 1: 2-STEP REGISTRATION WIZARD -->
+            <div class="farm-panel active" id="panel-register" role="tabpanel" aria-labelledby="tab-btn-register">
+              <div class="card">
+                <div class="wizard-stepper" aria-label="Registration Progress">
+                  <div class="wizard-step-node active" id="node-step-1">
+                    <div class="wizard-circle">1</div>
+                    <span class="wizard-step-title">Farm Details</span>
+                  </div>
+                  <div class="wizard-step-node" id="node-step-2">
+                    <div class="wizard-circle">2</div>
+                    <span class="wizard-step-title">Location</span>
+                  </div>
+                </div>
+
+                <form id="wizard-farm-form" novalidate>
+                  <!-- STEP 1: Farm Name & Land Area -->
+                  <div class="wizard-step-content active" id="step-content-1">
+                    <div class="form-grid-2">
+                      <div class="form-group">
+                        <label for="farm-farm-name">Farm Name <span class="required">*</span></label>
+                        <input type="text" id="farm-farm-name" class="form-control" placeholder="e.g. Green Acres North Plot" maxlength="100" required>
+                        <div class="field-error" id="err-farm-name"></div>
+                      </div>
+                      <div class="form-group">
+                        <label for="farm-land-area">Land area (acres) <span class="required">*</span></label>
+                        <input type="number" id="farm-land-area" class="form-control" placeholder="e.g. 5.0" step="any" min="0.01" required>
+                        <div class="field-error" id="err-land-area"></div>
+                      </div>
+                    </div>
+
+                    <div class="wizard-actions">
+                      <button type="button" class="btn btn-secondary" id="btn-cancel-edit" style="display: none;">
+                        <span>Cancel Edit</span>
+                      </button>
+                      <div style="flex: 1;"></div>
+                      <button type="button" class="btn btn-primary" id="btn-next-step1">
+                        <span>Next: Location</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- STEP 2: Location -->
+                  <div class="wizard-step-content" id="step-content-2">
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="farm-state">State <span class="required">*</span></label>
+                        <select id="farm-state" class="form-control" required>
+                          <option value="">-- Select State --</option>
+                        </select>
+                        <div class="field-error" id="err-state"></div>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="farm-district">District <span class="required">*</span></label>
+                        <select id="farm-district" class="form-control" disabled required>
+                          <option value="">-- Select State First --</option>
+                        </select>
+                        <div class="field-error" id="err-district"></div>
+                      </div>
+
+                      <div class="form-group full-width">
+                        <label for="farm-village">Village Name <span class="required">*</span></label>
+
+                        <div id="village-text-container">
+                          <input type="text" id="farm-village" class="form-control" placeholder="e.g. Manakondur" maxlength="100">
+                        </div>
+
+                        <div id="village-dropdown-container" style="display: none; flex-direction: column; gap: 8px;">
+                          <input type="text" id="farm-village-filter" class="form-control" placeholder="Type to filter villages..." autocomplete="off">
+                          <select id="farm-village-select" class="form-control">
+                            <option value="">-- Select District First --</option>
+                          </select>
+                        </div>
+
+                        <div class="field-error" id="err-village"></div>
+                      </div>
+                    </div>
+
+                    <p style="font-size: 12px; color: var(--muted); margin-top: 14px; margin-bottom: 0;">Weather is taken from the district centre, so villages in the same district show the same values.</p>
+
+                    <div class="wizard-actions">
+                      <button type="button" class="btn btn-secondary" id="btn-back-step2">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                        </svg>
+                        <span>Back: Farm Name</span>
+                      </button>
+                      <button type="button" class="btn btn-primary" id="btn-save-farm">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                          <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                          <polyline points="7 3 7 8 15 8"></polyline>
+                        </svg>
+                        <span id="btn-save-farm-text">Save Farm</span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- SUBTAB PANEL 2: REGISTERED HOLDINGS -->
+            <div class="farm-panel" id="panel-holdings" role="tabpanel" aria-labelledby="tab-btn-holdings">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+                <div>
+                  <h3 style="margin: 0;">Registered Farm Holdings</h3>
+                  <p style="margin: 2px 0 0 0; font-size: 13px; color: var(--muted);">View and manage your registered plots, GPS coordinates, and historical soil details.</p>
+                </div>
+                <button id="refresh-holdings-btn" class="btn btn-secondary btn-sm">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="23 4 23 10 17 10"></polyline>
+                    <polyline points="1 20 1 14 7 14"></polyline>
+                    <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                  </svg>
+                  <span>Refresh List</span>
+                </button>
+              </div>
+
+              <div id="holdings-empty-state" class="empty-state-box" style="display: none;">
+                <div class="empty-state-icon">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                  </svg>
+                </div>
+                <h4 style="margin: 0 0 6px 0; color: var(--text);">No farms registered yet</h4>
+                <p style="margin: 0 0 18px 0; font-size: 13.5px;">Register your agricultural holdings to enable precision crop recommendations.</p>
+                <button class="btn btn-primary" id="btn-empty-register">
+                  <span>Register Your First Farm</span>
+                </button>
+              </div>
+
+              <div id="holdings-cards-container" class="holdings-grid">
+                <div style="grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 32px;">Loading farm holdings...</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- CROP ADVISORY (#advisory)                                      -->
+        <!-- ============================================================== -->
+        <section id="advisory" class="page-view" aria-labelledby="advisory-heading">
+          <div class="page-header">
+            <h2 id="advisory-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <span>Personalized Crop Advisory</span>
+            </h2>
+            <p>Automated crop recommendations for your active farm, using dual machine learning models, 365-day climate weather, and Soil Health Card envelope validation.</p>
+          </div>
+
+          <div id="advisory-content" style="display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;">
+              <span id="advisory-model-badge" class="pill pill-info" style="font-weight: 600; display: none;"></span>
+              <button id="advisory-refresh-btn" class="btn btn-secondary btn-sm" title="Refresh advisory data">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 4 23 10 17 10"></polyline>
+                  <polyline points="1 20 1 14 7 14"></polyline>
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+                <span>Refresh</span>
+              </button>
+            </div>
+
+            <div id="advisory-weather-error" class="alert-box alert-danger" style="display: none; margin-bottom: 20px;"></div>
+
+            <div id="advisory-soil-notice" class="alert-box alert-warning" style="display: none; margin-bottom: 20px; background: #FFF9E6; border-left: 4px solid #E67E22; color: #7D4A00;">
+              <strong>⚠️ Notice:</strong> <span id="advisory-soil-notice-text">Your soil card values are outside the range this model was trained on, so this recommendation uses weather only.</span>
+            </div>
+
+            <div class="card" id="advisory-tiles-section" style="margin-bottom: 20px;">
+              <h3 style="margin-bottom: 4px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>Input Parameters &amp; Training Envelope Checks</span>
+              </h3>
+              <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">
+                Values extracted from your Soil Health Card and live atmospheric weather archive, checked against model training envelopes.
+              </p>
+
+              <div id="advisory-tiles-grid" class="tiles-7-grid"></div>
+
+              <p style="font-size: 12px; color: var(--muted); margin-top: 14px; margin-bottom: 0;">
+                Weather: yearly climate average (365 days ending 7 days ago)
+              </p>
+            </div>
+
+            <div id="advisory-results-container">
+              <div class="card" style="margin-bottom: 20px;">
+                <div class="badge-label">Primary Crop Recommendation</div>
+                <div id="advisory-crop-hero" class="crop-badge-hero">--</div>
+
+                <div class="confidence-meter" style="margin: 16px 0 10px 0;">
+                  <div id="advisory-confidence-bar" class="confidence-fill" style="width: 0%;"></div>
+                </div>
+
+                <div id="advisory-tier-message" style="font-size: 15px; font-weight: 700; color: var(--primary-dark); margin: 10px 0; text-align: center;">
+                  --
+                </div>
+
+                <div class="metric-pills" style="justify-content: center; margin-bottom: 16px;">
+                  <span id="advisory-conf-pill" class="pill pill-success">Confidence: --%</span>
+                  <span id="advisory-stability-pill" class="pill pill-info">Stability: --%</span>
+                  <span id="advisory-range-pill" class="pill pill-success">In Range</span>
+                </div>
+
+                <div id="advisory-alert-box" class="alert-box alert-danger" style="display: none;"></div>
+              </div>
+
+              <div class="card">
+                <h3 style="margin-bottom: 4px;">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                  </svg>
+                  <span>Top-3 Crop Recommendations</span>
+                </h3>
+                <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">
+                  Ranked by model prediction probability and agro-climatic percentile profiles.
+                </p>
+
+                <div id="advisory-top3-cards" class="top3-cards-grid"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SOIL CARD (#soil)                                              -->
+        <!-- ============================================================== -->
+        <section id="soil" class="page-view" aria-labelledby="soil-heading">
+          <div class="page-header">
+            <h2 id="soil-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 2v7.31a2 2 0 0 1-.59 1.41L4.7 15.43a4 4 0 0 0 2.83 6.83h9a4 4 0 0 0 2.83-6.83l-4.71-4.71a2 2 0 0 1-.59-1.41V2"></path>
+                <line x1="8" y1="2" x2="16" y2="2"></line>
+              </svg>
+              <span>Soil Health Card</span>
+            </h2>
+            <p>Upload a Soil Health Card (PDF, PNG, JPG, or JPEG) to record farmer-specific soil nutrients (N, P, K, pH) for your active farm.</p>
+          </div>
+
+          <div id="soil-main-container" style="display: none;">
+            <div style="margin-bottom: 16px;">
+              <span id="soil-status-badge" class="pill pill-info">No Soil Record</span>
+            </div>
+
+            <!-- STATE 1: UPLOAD & READ VIEW -->
+            <div id="soil-upload-view">
+              <div class="soil-card-grid">
+                <div class="card">
+                  <h3 style="margin-bottom: 6px;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Upload Card</span>
+                  </h3>
+                  <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">
+                    Upload your official government Soil Health Card. Accepts only PDF, PNG, JPG, or JPEG.
+                  </p>
+
+                  <div class="soil-dropzone" id="soil-dropzone">
+                    <input type="file" id="soil-card-input" accept=".pdf,.png,.jpg,.jpeg" style="display: none;">
+                    <div class="soil-dropzone-icon">
+                      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="12" y1="18" x2="12" y2="12"></line>
+                        <line x1="9" y1="15" x2="15" y2="15"></line>
+                      </svg>
+                    </div>
+                    <div style="font-weight: 600; font-size: 14px; color: var(--text);">Click to select or drop card file</div>
+                    <div style="font-size: 12px; color: var(--muted);">Accepts PDF, PNG, JPG, JPEG (Max 10MB)</div>
+                  </div>
+
+                  <div id="soil-selected-file" class="soil-selected-file" style="display: none;">
+                    <div style="display: flex; align-items: center; gap: 8px; overflow: hidden;">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path>
+                        <polyline points="13 2 13 9 20 9"></polyline>
+                      </svg>
+                      <span id="soil-selected-filename" style="font-weight: 600; text-overflow: ellipsis; overflow: hidden; white-space: nowrap;">filename.jpg</span>
+                    </div>
+                    <button type="button" id="btn-clear-file" class="btn btn-secondary btn-sm" style="padding: 2px 8px; font-size: 11px;">Clear</button>
+                  </div>
+
+                  <p style="font-size: 12px; color: #64748B; margin-top: 14px; margin-bottom: 6px; line-height: 1.4;">
+                    The card image is sent to Google's Gemini service to be read. This app does not store it.
+                  </p>
+
+                  <button type="button" id="btn-read-card" class="btn btn-primary" style="width: 100%; margin-top: 6px;" disabled>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <span>Read card</span>
+                  </button>
+
+                  <div style="text-align: center; margin: 12px 0 6px 0; font-size: 12px; color: var(--muted); font-weight: 600;">
+                    &mdash; OR &mdash;
+                  </div>
+
+                  <button type="button" id="btn-enter-manually" class="btn btn-secondary" style="width: 100%;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                      <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    <span>Enter values manually</span>
+                  </button>
+
+                  <div id="soil-rejection-box" class="alert-box alert-danger" style="display: none; margin-top: 16px;"></div>
+                </div>
+
+                <div class="card">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 8px;">
+                    <h3 style="margin: 0;">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="3" y1="9" x2="21" y2="9"></line>
+                        <line x1="9" y1="21" x2="9" y2="9"></line>
+                      </svg>
+                      <span>Soil Nutrients</span>
+                    </h3>
+                    <button type="button" id="btn-edit-card-values" class="btn btn-secondary btn-sm" style="display: none; padding: 4px 10px; font-size: 12px;">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                      </svg>
+                      <span>Edit values</span>
+                    </button>
+                  </div>
+                  <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">
+                    Verify values from your card, edit if needed, or enter values manually.
+                  </p>
+
+                  <div id="soil-engine-box" style="display: none; margin-bottom: 14px; padding: 10px 14px; background: #F8FAFC; border-radius: 6px; border: 1px solid #E2E8F0; font-size: 12.5px; color: #334155;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                      <strong>Engine:</strong> <span id="soil-engine-badge" class="pill pill-info" style="font-size: 11px;">--</span>
+                    </div>
+                  </div>
+
+                  <div class="soil-parameters-grid">
+                    <div class="soil-param-box" id="box-n">
+                      <div class="soil-param-header">
+                        <label for="input-soil-n" class="soil-param-label">Nitrogen (N)</label>
+                        <span class="pill pill-success" id="badge-source-n" style="display: none; font-size: 10px;">Read from card</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-n" class="soil-number-input" placeholder="--" readonly>
+                        <span class="soil-param-unit">kg/ha</span>
+                      </div>
+                      <div class="matched-line-text" id="line-n" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-n"></div>
+                    </div>
+
+                    <div class="soil-param-box" id="box-p">
+                      <div class="soil-param-header">
+                        <label for="input-soil-p" class="soil-param-label">Phosphorus (P)</label>
+                        <span class="pill pill-success" id="badge-source-p" style="display: none; font-size: 10px;">Read from card</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-p" class="soil-number-input" placeholder="--" readonly>
+                        <span class="soil-param-unit">kg/ha</span>
+                      </div>
+                      <div class="matched-line-text" id="line-p" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-p"></div>
+                    </div>
+
+                    <div class="soil-param-box" id="box-k">
+                      <div class="soil-param-header">
+                        <label for="input-soil-k" class="soil-param-label">Potassium (K)</label>
+                        <span class="pill pill-success" id="badge-source-k" style="display: none; font-size: 10px;">Read from card</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-k" class="soil-number-input" placeholder="--" readonly>
+                        <span class="soil-param-unit">kg/ha</span>
+                      </div>
+                      <div class="matched-line-text" id="line-k" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-k"></div>
+                    </div>
+
+                    <div class="soil-param-box" id="box-ph">
+                      <div class="soil-param-header">
+                        <label for="input-soil-ph" class="soil-param-label">Soil pH</label>
+                        <span class="pill pill-success" id="badge-source-ph" style="display: none; font-size: 10px;">Read from card</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-ph" class="soil-number-input" placeholder="--" readonly>
+                        <span class="soil-param-unit">pH scale</span>
+                      </div>
+                      <div class="matched-line-text" id="line-ph" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-ph"></div>
+                    </div>
+
+                    <div class="soil-param-box" id="box-oc">
+                      <div class="soil-param-header">
+                        <label for="input-soil-oc" class="soil-param-label">Organic Carbon (OC)</label>
+                        <span class="pill pill-secondary" id="badge-source-oc" style="font-size: 10px;">Optional</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-oc" class="soil-number-input" placeholder="--" readonly step="any">
+                        <span class="soil-param-unit">%</span>
+                      </div>
+                      <div class="matched-line-text" id="line-oc" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-oc"></div>
+                    </div>
+
+                    <div class="soil-param-box" id="box-ec">
+                      <div class="soil-param-header">
+                        <label for="input-soil-ec" class="soil-param-label">Electrical Conductivity (EC)</label>
+                        <span class="pill pill-secondary" id="badge-source-ec" style="font-size: 10px;">Optional</span>
+                      </div>
+                      <div class="soil-input-row">
+                        <input type="number" id="input-soil-ec" class="soil-number-input" placeholder="--" readonly step="any">
+                        <span class="soil-param-unit">dS/m</span>
+                      </div>
+                      <div class="matched-line-text" id="line-ec" style="display: none;"></div>
+                      <div class="soil-field-feedback" id="feedback-ec"></div>
+                    </div>
+                  </div>
+
+                  <div style="margin-top: 18px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="chk-values-match" style="cursor: pointer; width: 16px; height: 16px;" disabled>
+                    <label for="chk-values-match" id="lbl-values-match" style="font-size: 13px; color: var(--text); font-weight: 600; cursor: pointer;">
+                      These values match my card
+                    </label>
+                  </div>
+
+                  <div id="soil-envelope-summary" class="alert-box alert-warning" style="display: none; margin-top: 14px; background: #FFF9E6; border-left: 4px solid #E67E22; color: #7D4A00; font-size: 13px;">
+                    Some values are outside the range this model was trained on, so the recommendation will use weather only.
+                  </div>
+
+                  <div style="display: flex; gap: 10px; margin-top: 16px;">
+                    <button type="button" id="btn-save-to-farm" class="btn btn-primary" style="flex: 1;" disabled>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                        <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                        <polyline points="7 3 7 8 15 8"></polyline>
+                      </svg>
+                      <span>Save to this farm</span>
+                    </button>
+                    <button type="button" id="btn-clear-soil" class="btn btn-secondary">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                      </svg>
+                      <span>Clear</span>
+                    </button>
+                  </div>
+                  <div id="soil-save-msg" style="margin-top: 8px; font-size: 13px; text-align: center;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STATE 2: SAVED STATE VIEW -->
+            <div id="soil-saved-view" style="display: none;">
+              <div class="card soil-saved-card">
+                <div style="display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 20px;">
+                  <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 44px; height: 44px; border-radius: 50%; background: #D1FAE5; display: flex; align-items: center; justify-content: center; color: #059669;">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 style="margin: 0; color: #065F46; font-size: 18px;">Saved Soil Health Card</h3>
+                      <p id="saved-soil-meta" style="margin: 3px 0 0 0; font-size: 13px; color: #047857;">Source: Soil Health Card (read from uploaded card)</p>
+                    </div>
+                  </div>
+                  <span class="pill pill-success" style="font-weight: 600;">Saved soil values active for this farm</span>
+                </div>
+
+                <div class="soil-parameters-grid">
+                  <div class="soil-param-box" id="saved-box-n">
+                    <div class="soil-param-header">
+                      <span class="soil-param-label">Nitrogen (N)</span>
+                      <span class="pill pill-warning" id="saved-badge-range-n" style="display: none; font-size: 10px;">outside training range</span>
+                    </div>
+                    <div class="soil-param-val-row">
+                      <span class="soil-param-value" id="saved-val-n">--</span>
+                      <span class="soil-param-unit">kg/ha</span>
+                    </div>
+                  </div>
+
+                  <div class="soil-param-box" id="saved-box-p">
+                    <div class="soil-param-header">
+                      <span class="soil-param-label">Phosphorus (P)</span>
+                      <span class="pill pill-warning" id="saved-badge-range-p" style="display: none; font-size: 10px;">outside training range</span>
+                    </div>
+                    <div class="soil-param-val-row">
+                      <span class="soil-param-value" id="saved-val-p">--</span>
+                      <span class="soil-param-unit">kg/ha</span>
+                    </div>
+                  </div>
+
+                  <div class="soil-param-box" id="saved-box-k">
+                    <div class="soil-param-header">
+                      <span class="soil-param-label">Potassium (K)</span>
+                      <span class="pill pill-warning" id="saved-badge-range-k" style="display: none; font-size: 10px;">outside training range</span>
+                    </div>
+                    <div class="soil-param-val-row">
+                      <span class="soil-param-value" id="saved-val-k">--</span>
+                      <span class="soil-param-unit">kg/ha</span>
+                    </div>
+                  </div>
+
+                  <div class="soil-param-box" id="saved-box-ph">
+                    <div class="soil-param-header">
+                      <span class="soil-param-label">Soil pH</span>
+                      <span class="pill pill-warning" id="saved-badge-range-ph" style="display: none; font-size: 10px;">outside training range</span>
+                    </div>
+                    <div class="soil-param-val-row">
+                      <span class="soil-param-value" id="saved-val-ph">--</span>
+                      <span class="soil-param-unit">pH scale</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; align-items: center;">
+                  <button type="button" class="btn btn-secondary" id="btn-edit-saved-soil">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                      <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                    <span>Edit values</span>
+                  </button>
+                  <a href="#advisory" class="btn btn-primary">
+                    <span>Back to Crop Advisory</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-secondary" id="btn-remove-saved-soil" style="color: #DC2626; border-color: #FCA5A5;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="3 6 5 6 21 6"></polyline>
+                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                    </svg>
+                    <span>Remove saved soil</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- INCOME (#income)                                               -->
+        <!-- ============================================================== -->
+        <section id="income" class="page-view" aria-labelledby="income-heading">
+          <div class="page-header">
+            <h2 id="income-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+              <span>Estimated Income</span>
+            </h2>
+            <p>Gross income estimate for your active farm's top 3 recommended crops using live mandi prices and typical yields.</p>
+          </div>
+
+          <div id="income-content" style="display: none;">
+            <div id="income-error" class="alert-box alert-danger" style="display: none; margin-bottom: 16px;"></div>
+            <div id="income-no-area" class="alert-box alert-warning" style="display: none; margin-bottom: 16px; background: #FFF9E6; border-left: 4px solid #E67E22; color: #7D4A00;">
+              <strong>⚠️ Land Area Missing:</strong> This farm has no land area (acres) recorded. Edit the farm in My Farms to calculate total income.
+            </div>
+
+            <div class="card">
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;">
+                <div>
+                  <h3 style="margin: 0;" id="income-farm-summary">--</h3>
+                  <p id="income-status-text" style="margin: 4px 0 0 0; font-size: 13px; color: var(--muted);">Loading mandi prices and yields...</p>
+                </div>
+                <button id="income-refresh-btn" class="btn btn-secondary btn-sm">
+                  <span>Refresh</span>
+                </button>
+              </div>
+
+              <div style="overflow-x: auto;">
+                <table class="income-table">
+                  <thead>
+                    <tr>
+                      <th>Crop</th>
+                      <th>Mandi Price (Rs/quintal)</th>
+                      <th>Expected Yield (quintals/acre)</th>
+                      <th>Estimated Income (Rs)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="income-table-body"></tbody>
+                </table>
+              </div>
+
+              <p style="font-size: 12px; color: var(--muted); margin-top: 14px; margin-bottom: 0;">
+                Gross income before costs. Prices from the latest mandi report; yield from historical averages. Estimates only.
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ============================================================== -->
+      <!-- FOOTER                                                         -->
+      <!-- ============================================================== -->
+      <footer>
+        <p>GROW2GAIN Crop Recommendation System &bull; FastAPI, Python scikit-learn &amp; Open-Meteo</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Client-side Scripts (order: app.js, farms.js, advisory.js, soil.js) -->
+  <script src="app.js"></script>
+  <script src="farms.js"></script>
+  <script src="advisory.js"></script>
+  <script src="soil.js"></script>
+</body>
+</html>
