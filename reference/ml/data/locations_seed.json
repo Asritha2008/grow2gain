@@ -1,0 +1,1192 @@
+[
+  {
+    "district": "Pune",
+    "state": "Maharashtra",
+    "latitude": 18.51957,
+    "longitude": 73.85535,
+    "query_name": "Pune"
+  },
+  {
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "latitude": 21.14631,
+    "longitude": 79.08491,
+    "query_name": "Nagpur"
+  },
+  {
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "latitude": 19.99727,
+    "longitude": 73.79096,
+    "query_name": "Nashik"
+  },
+  {
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "latitude": 19.87757,
+    "longitude": 75.34226,
+    "query_name": "Aurangabad"
+  },
+  {
+    "district": "Solapur",
+    "state": "Maharashtra",
+    "latitude": 17.67152,
+    "longitude": 75.91044,
+    "query_name": "Solapur"
+  },
+  {
+    "district": "Kolhāpur",
+    "state": "Maharashtra",
+    "latitude": 16.69563,
+    "longitude": 74.23167,
+    "query_name": "Kolhapur"
+  },
+  {
+    "district": "Satara",
+    "state": "Maharashtra",
+    "latitude": 17.68589,
+    "longitude": 73.99333,
+    "query_name": "Satara"
+  },
+  {
+    "district": "Himatnagar",
+    "state": "Gujarat",
+    "latitude": 23.59893,
+    "longitude": 72.96602,
+    "query_name": "Ahmednagar"
+  },
+  {
+    "district": "Amravati",
+    "state": "Maharashtra",
+    "latitude": 20.93333,
+    "longitude": 77.75,
+    "query_name": "Amravati"
+  },
+  {
+    "district": "Nanded",
+    "state": "Maharashtra",
+    "latitude": 19.16023,
+    "longitude": 77.31497,
+    "query_name": "Nanded"
+  },
+  {
+    "district": "Jalgaon",
+    "state": "Maharashtra",
+    "latitude": 21.00292,
+    "longitude": 75.56602,
+    "query_name": "Jalgaon"
+  },
+  {
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "latitude": 25.31668,
+    "longitude": 83.01041,
+    "query_name": "Varanasi"
+  },
+  {
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "latitude": 26.83928,
+    "longitude": 80.92313,
+    "query_name": "Lucknow"
+  },
+  {
+    "district": "Agra",
+    "state": "Uttar Pradesh",
+    "latitude": 27.18333,
+    "longitude": 78.01667,
+    "query_name": "Agra"
+  },
+  {
+    "district": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "latitude": 25.44478,
+    "longitude": 81.84322,
+    "query_name": "Prayagraj"
+  },
+  {
+    "district": "Meerut",
+    "state": "Uttar Pradesh",
+    "latitude": 28.98002,
+    "longitude": 77.70636,
+    "query_name": "Meerut"
+  },
+  {
+    "district": "Bareilly",
+    "state": "Uttar Pradesh",
+    "latitude": 28.36678,
+    "longitude": 79.43167,
+    "query_name": "Bareilly"
+  },
+  {
+    "district": "Aligarh",
+    "state": "Uttar Pradesh",
+    "latitude": 27.88145,
+    "longitude": 78.07464,
+    "query_name": "Aligarh"
+  },
+  {
+    "district": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "latitude": 26.76628,
+    "longitude": 83.36889,
+    "query_name": "Gorakhpur"
+  },
+  {
+    "district": "Jhānsi",
+    "state": "Uttar Pradesh",
+    "latitude": 25.45887,
+    "longitude": 78.57994,
+    "query_name": "Jhansi"
+  },
+  {
+    "district": "Morādābād",
+    "state": "Uttar Pradesh",
+    "latitude": 28.83893,
+    "longitude": 78.77684,
+    "query_name": "Moradabad"
+  },
+  {
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "latitude": 30.91204,
+    "longitude": 75.85379,
+    "query_name": "Ludhiana"
+  },
+  {
+    "district": "Amritsar",
+    "state": "Punjab",
+    "latitude": 31.62234,
+    "longitude": 74.87534,
+    "query_name": "Amritsar"
+  },
+  {
+    "district": "Jalandhar",
+    "state": "Punjab",
+    "latitude": 31.32556,
+    "longitude": 75.57917,
+    "query_name": "Jalandhar"
+  },
+  {
+    "district": "Patiāla",
+    "state": "Punjab",
+    "latitude": 30.33625,
+    "longitude": 76.3922,
+    "query_name": "Patiala"
+  },
+  {
+    "district": "Bathinda",
+    "state": "Punjab",
+    "latitude": 30.20747,
+    "longitude": 74.93893,
+    "query_name": "Bathinda"
+  },
+  {
+    "district": "Hoshiārpur",
+    "state": "Punjab",
+    "latitude": 31.53723,
+    "longitude": 75.91269,
+    "query_name": "Hoshiarpur"
+  },
+  {
+    "district": "Firozpur",
+    "state": "Punjab",
+    "latitude": 30.92574,
+    "longitude": 74.61311,
+    "query_name": "Firozpur"
+  },
+  {
+    "district": "Karnāl",
+    "state": "Haryana",
+    "latitude": 29.69197,
+    "longitude": 76.98448,
+    "query_name": "Karnal"
+  },
+  {
+    "district": "Ambāla",
+    "state": "Haryana",
+    "latitude": 30.36099,
+    "longitude": 76.79782,
+    "query_name": "Ambala"
+  },
+  {
+    "district": "Hisar",
+    "state": "Haryana",
+    "latitude": 29.15394,
+    "longitude": 75.72294,
+    "query_name": "Hisar"
+  },
+  {
+    "district": "Rohtak",
+    "state": "Haryana",
+    "latitude": 28.89447,
+    "longitude": 76.58917,
+    "query_name": "Rohtak"
+  },
+  {
+    "district": "Panipat",
+    "state": "Haryana",
+    "latitude": 29.38747,
+    "longitude": 76.96825,
+    "query_name": "Panipat"
+  },
+  {
+    "district": "Sonīpat",
+    "state": "Haryana",
+    "latitude": 28.99478,
+    "longitude": 77.01937,
+    "query_name": "Sonipat"
+  },
+  {
+    "district": "Sirsa",
+    "state": "Haryana",
+    "latitude": 29.53489,
+    "longitude": 75.02898,
+    "query_name": "Sirsa"
+  },
+  {
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "latitude": 26.91962,
+    "longitude": 75.78781,
+    "query_name": "Jaipur"
+  },
+  {
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "latitude": 26.26841,
+    "longitude": 73.00594,
+    "query_name": "Jodhpur"
+  },
+  {
+    "district": "Kota",
+    "state": "Rajasthan",
+    "latitude": 25.18254,
+    "longitude": 75.83907,
+    "query_name": "Kota"
+  },
+  {
+    "district": "Bikaner",
+    "state": "Rajasthan",
+    "latitude": 28.01762,
+    "longitude": 73.31495,
+    "query_name": "Bikaner"
+  },
+  {
+    "district": "Udaipur",
+    "state": "Rajasthan",
+    "latitude": 24.58584,
+    "longitude": 73.71346,
+    "query_name": "Udaipur"
+  },
+  {
+    "district": "Ajmer",
+    "state": "Rajasthan",
+    "latitude": 26.4521,
+    "longitude": 74.63867,
+    "query_name": "Ajmer"
+  },
+  {
+    "district": "Alwar",
+    "state": "Rajasthan",
+    "latitude": 27.56246,
+    "longitude": 76.625,
+    "query_name": "Alwar"
+  },
+  {
+    "district": "Sīkar",
+    "state": "Rajasthan",
+    "latitude": 27.61206,
+    "longitude": 75.13996,
+    "query_name": "Sikar"
+  },
+  {
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "latitude": 23.02579,
+    "longitude": 72.58727,
+    "query_name": "Ahmedabad"
+  },
+  {
+    "district": "Surat",
+    "state": "Gujarat",
+    "latitude": 21.19594,
+    "longitude": 72.83023,
+    "query_name": "Surat"
+  },
+  {
+    "district": "Vadodara",
+    "state": "Gujarat",
+    "latitude": 22.29941,
+    "longitude": 73.20812,
+    "query_name": "Vadodara"
+  },
+  {
+    "district": "Rajkot",
+    "state": "Gujarat",
+    "latitude": 22.29161,
+    "longitude": 70.79322,
+    "query_name": "Rajkot"
+  },
+  {
+    "district": "Bhavnagar",
+    "state": "Gujarat",
+    "latitude": 21.76287,
+    "longitude": 72.15331,
+    "query_name": "Bhavnagar"
+  },
+  {
+    "district": "Jamnagar",
+    "state": "Gujarat",
+    "latitude": 22.47292,
+    "longitude": 70.06673,
+    "query_name": "Jamnagar"
+  },
+  {
+    "district": "Jūnāgadh",
+    "state": "Gujarat",
+    "latitude": 21.51966,
+    "longitude": 70.45981,
+    "query_name": "Junagadh"
+  },
+  {
+    "district": "Anand",
+    "state": "Gujarat",
+    "latitude": 22.55251,
+    "longitude": 72.9552,
+    "query_name": "Anand"
+  },
+  {
+    "district": "Gandhinagar",
+    "state": "Gujarat",
+    "latitude": 23.21667,
+    "longitude": 72.68333,
+    "query_name": "Gandhinagar"
+  },
+  {
+    "district": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.97194,
+    "longitude": 77.59369,
+    "query_name": "Bengaluru"
+  },
+  {
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "latitude": 12.29791,
+    "longitude": 76.63925,
+    "query_name": "Mysuru"
+  },
+  {
+    "district": "Belagavi",
+    "state": "Karnataka",
+    "latitude": 15.85212,
+    "longitude": 74.50447,
+    "query_name": "Belagavi"
+  },
+  {
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "latitude": 15.46005,
+    "longitude": 75.00778,
+    "query_name": "Dharwad"
+  },
+  {
+    "district": "Kalaburagi",
+    "state": "Karnataka",
+    "latitude": 17.33583,
+    "longitude": 76.83757,
+    "query_name": "Kalaburagi"
+  },
+  {
+    "district": "Mangaluru",
+    "state": "Karnataka",
+    "latitude": 12.91723,
+    "longitude": 74.85603,
+    "query_name": "Mangaluru"
+  },
+  {
+    "district": "Shivamogga",
+    "state": "Karnataka",
+    "latitude": 13.93157,
+    "longitude": 75.56791,
+    "query_name": "Shivamogga"
+  },
+  {
+    "district": "Ballari",
+    "state": "Karnataka",
+    "latitude": 15.14205,
+    "longitude": 76.92398,
+    "query_name": "Ballari"
+  },
+  {
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "latitude": 13.08784,
+    "longitude": 80.27847,
+    "query_name": "Chennai"
+  },
+  {
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "latitude": 11.00555,
+    "longitude": 76.96612,
+    "query_name": "Coimbatore"
+  },
+  {
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "latitude": 9.919,
+    "longitude": 78.11953,
+    "query_name": "Madurai"
+  },
+  {
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "latitude": 10.8155,
+    "longitude": 78.69651,
+    "query_name": "Tiruchirappalli"
+  },
+  {
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "latitude": 11.65376,
+    "longitude": 78.15538,
+    "query_name": "Salem"
+  },
+  {
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "latitude": 8.72742,
+    "longitude": 77.6838,
+    "query_name": "Tirunelveli"
+  },
+  {
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "latitude": 11.3428,
+    "longitude": 77.72741,
+    "query_name": "Erode"
+  },
+  {
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "latitude": 12.9184,
+    "longitude": 79.13255,
+    "query_name": "Vellore"
+  },
+  {
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "latitude": 10.78523,
+    "longitude": 79.13909,
+    "query_name": "Thanjavur"
+  },
+  {
+    "district": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "latitude": 17.68009,
+    "longitude": 83.20161,
+    "query_name": "Visakhapatnam"
+  },
+  {
+    "district": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "latitude": 16.50745,
+    "longitude": 80.6466,
+    "query_name": "Vijayawada"
+  },
+  {
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "latitude": 16.29974,
+    "longitude": 80.45729,
+    "query_name": "Guntur"
+  },
+  {
+    "district": "Nellore",
+    "state": "Andhra Pradesh",
+    "latitude": 14.44992,
+    "longitude": 79.98697,
+    "query_name": "Nellore"
+  },
+  {
+    "district": "Kurnool",
+    "state": "Andhra Pradesh",
+    "latitude": 15.82887,
+    "longitude": 78.03602,
+    "query_name": "Kurnool"
+  },
+  {
+    "district": "Kākināda",
+    "state": "Andhra Pradesh",
+    "latitude": 16.96036,
+    "longitude": 82.23809,
+    "query_name": "Kakinada"
+  },
+  {
+    "district": "Tirupati",
+    "state": "Andhra Pradesh",
+    "latitude": 13.63551,
+    "longitude": 79.41989,
+    "query_name": "Tirupati"
+  },
+  {
+    "district": "Anantapur",
+    "state": "Andhra Pradesh",
+    "latitude": 14.67784,
+    "longitude": 77.60813,
+    "query_name": "Anantapur"
+  },
+  {
+    "district": "Hyderabad",
+    "state": "Telangana",
+    "latitude": 17.38405,
+    "longitude": 78.45636,
+    "query_name": "Hyderabad"
+  },
+  {
+    "district": "Warangal",
+    "state": "Telangana",
+    "latitude": 18.0,
+    "longitude": 79.58333,
+    "query_name": "Warangal"
+  },
+  {
+    "district": "Nizāmābād",
+    "state": "Telangana",
+    "latitude": 18.67154,
+    "longitude": 78.0988,
+    "query_name": "Nizamabad"
+  },
+  {
+    "district": "Karīmnagar",
+    "state": "Telangana",
+    "latitude": 18.43915,
+    "longitude": 79.12856,
+    "query_name": "Karimnagar"
+  },
+  {
+    "district": "Khammam",
+    "state": "Telangana",
+    "latitude": 17.24767,
+    "longitude": 80.14368,
+    "query_name": "Khammam"
+  },
+  {
+    "district": "Nalgonda",
+    "state": "Telangana",
+    "latitude": 17.05439,
+    "longitude": 79.26707,
+    "query_name": "Nalgonda"
+  },
+  {
+    "district": "Mahbūbnagar",
+    "state": "Telangana",
+    "latitude": 16.74385,
+    "longitude": 77.98597,
+    "query_name": "Mahbubnagar"
+  },
+  {
+    "district": "Kolkata",
+    "state": "West Bengal",
+    "latitude": 22.56263,
+    "longitude": 88.36304,
+    "query_name": "Kolkata"
+  },
+  {
+    "district": "Howrah",
+    "state": "West Bengal",
+    "latitude": 22.57688,
+    "longitude": 88.31857,
+    "query_name": "Howrah"
+  },
+  {
+    "district": "Darjeeling",
+    "state": "West Bengal",
+    "latitude": 27.03333,
+    "longitude": 88.26667,
+    "query_name": "Darjeeling"
+  },
+  {
+    "district": "Jalpāiguri",
+    "state": "West Bengal",
+    "latitude": 26.51667,
+    "longitude": 88.73333,
+    "query_name": "Jalpaiguri"
+  },
+  {
+    "district": "Nadiād",
+    "state": "Gujarat",
+    "latitude": 22.69385,
+    "longitude": 72.86157,
+    "query_name": "Nadia"
+  },
+  {
+    "district": "Murshidābād",
+    "state": "West Bengal",
+    "latitude": 24.1839,
+    "longitude": 88.27171,
+    "query_name": "Murshidabad"
+  },
+  {
+    "district": "Bardhaman",
+    "state": "West Bengal",
+    "latitude": 23.25572,
+    "longitude": 87.85691,
+    "query_name": "Bardhaman"
+  },
+  {
+    "district": "Medinīpur",
+    "state": "West Bengal",
+    "latitude": 22.42114,
+    "longitude": 87.32257,
+    "query_name": "Medinipur"
+  },
+  {
+    "district": "Patna",
+    "state": "Bihar",
+    "latitude": 25.59408,
+    "longitude": 85.13563,
+    "query_name": "Patna"
+  },
+  {
+    "district": "Gaya",
+    "state": "Bihar",
+    "latitude": 24.79686,
+    "longitude": 85.00385,
+    "query_name": "Gaya"
+  },
+  {
+    "district": "Bhagalpur",
+    "state": "Bihar",
+    "latitude": 25.24446,
+    "longitude": 86.97183,
+    "query_name": "Bhagalpur"
+  },
+  {
+    "district": "Muzaffarpur",
+    "state": "Bihar",
+    "latitude": 26.12259,
+    "longitude": 85.39055,
+    "query_name": "Muzaffarpur"
+  },
+  {
+    "district": "Purnia",
+    "state": "Bihar",
+    "latitude": 25.77895,
+    "longitude": 87.47422,
+    "query_name": "Purnia"
+  },
+  {
+    "district": "Darbhanga",
+    "state": "Bihar",
+    "latitude": 26.15216,
+    "longitude": 85.89707,
+    "query_name": "Darbhanga"
+  },
+  {
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "latitude": 23.25469,
+    "longitude": 77.40289,
+    "query_name": "Bhopal"
+  },
+  {
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "latitude": 22.71792,
+    "longitude": 75.8333,
+    "query_name": "Indore"
+  },
+  {
+    "district": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "latitude": 23.16697,
+    "longitude": 79.95006,
+    "query_name": "Jabalpur"
+  },
+  {
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "latitude": 26.22983,
+    "longitude": 78.17337,
+    "query_name": "Gwalior"
+  },
+  {
+    "district": "Ujjain",
+    "state": "Madhya Pradesh",
+    "latitude": 23.18239,
+    "longitude": 75.77643,
+    "query_name": "Ujjain"
+  },
+  {
+    "district": "Saugor",
+    "state": "Madhya Pradesh",
+    "latitude": 23.83877,
+    "longitude": 78.73874,
+    "query_name": "Sagar"
+  },
+  {
+    "district": "Dewas",
+    "state": "Madhya Pradesh",
+    "latitude": 22.96585,
+    "longitude": 76.05526,
+    "query_name": "Dewas"
+  },
+  {
+    "district": "Satna",
+    "state": "Madhya Pradesh",
+    "latitude": 24.57726,
+    "longitude": 80.82719,
+    "query_name": "Satna"
+  },
+  {
+    "district": "Thiruvananthapuram",
+    "state": "Kerala",
+    "latitude": 8.4855,
+    "longitude": 76.94924,
+    "query_name": "Thiruvananthapuram"
+  },
+  {
+    "district": "Kochi",
+    "state": "Kerala",
+    "latitude": 9.93988,
+    "longitude": 76.26022,
+    "query_name": "Kochi"
+  },
+  {
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "latitude": 11.24802,
+    "longitude": 75.7804,
+    "query_name": "Kozhikode"
+  },
+  {
+    "district": "Thrissur",
+    "state": "Kerala",
+    "latitude": 10.51667,
+    "longitude": 76.21667,
+    "query_name": "Thrissur"
+  },
+  {
+    "district": "Kollam",
+    "state": "Kerala",
+    "latitude": 8.88113,
+    "longitude": 76.58469,
+    "query_name": "Kollam"
+  },
+  {
+    "district": "Palakkad",
+    "state": "Kerala",
+    "latitude": 10.77319,
+    "longitude": 76.65366,
+    "query_name": "Palakkad"
+  },
+  {
+    "district": "Alappuzha",
+    "state": "Kerala",
+    "latitude": 9.49004,
+    "longitude": 76.3264,
+    "query_name": "Alappuzha"
+  },
+  {
+    "district": "Kannur",
+    "state": "Kerala",
+    "latitude": 11.86752,
+    "longitude": 75.35763,
+    "query_name": "Kannur"
+  },
+  {
+    "district": "Bhubaneswar",
+    "state": "Odisha",
+    "latitude": 20.27241,
+    "longitude": 85.83385,
+    "query_name": "Bhubaneswar"
+  },
+  {
+    "district": "Cuttack",
+    "state": "Odisha",
+    "latitude": 20.46497,
+    "longitude": 85.87927,
+    "query_name": "Cuttack"
+  },
+  {
+    "district": "Rourkela",
+    "state": "Odisha",
+    "latitude": 22.22496,
+    "longitude": 84.86414,
+    "query_name": "Rourkela"
+  },
+  {
+    "district": "Sambalpur",
+    "state": "Odisha",
+    "latitude": 21.46527,
+    "longitude": 83.97573,
+    "query_name": "Sambalpur"
+  },
+  {
+    "district": "Puri",
+    "state": "Odisha",
+    "latitude": 19.79825,
+    "longitude": 85.82494,
+    "query_name": "Puri"
+  },
+  {
+    "district": "Balasore",
+    "state": "Odisha",
+    "latitude": 21.49266,
+    "longitude": 86.93348,
+    "query_name": "Balasore"
+  },
+  {
+    "district": "Guwahati",
+    "state": "Assam",
+    "latitude": 26.1844,
+    "longitude": 91.7458,
+    "query_name": "Guwahati"
+  },
+  {
+    "district": "Silchar",
+    "state": "Assam",
+    "latitude": 24.82733,
+    "longitude": 92.79787,
+    "query_name": "Silchar"
+  },
+  {
+    "district": "Dibrugarh",
+    "state": "Assam",
+    "latitude": 27.47989,
+    "longitude": 94.90837,
+    "query_name": "Dibrugarh"
+  },
+  {
+    "district": "Jorhat",
+    "state": "Assam",
+    "latitude": 26.75751,
+    "longitude": 94.20306,
+    "query_name": "Jorhat"
+  },
+  {
+    "district": "Nagaon",
+    "state": "Assam",
+    "latitude": 26.35,
+    "longitude": 92.66667,
+    "query_name": "Nagaon"
+  },
+  {
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "latitude": 23.34316,
+    "longitude": 85.3094,
+    "query_name": "Ranchi"
+  },
+  {
+    "district": "Jamshedpur",
+    "state": "Jharkhand",
+    "latitude": 22.80278,
+    "longitude": 86.18545,
+    "query_name": "Jamshedpur"
+  },
+  {
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "latitude": 23.79759,
+    "longitude": 86.42992,
+    "query_name": "Dhanbad"
+  },
+  {
+    "district": "Bokaro",
+    "state": "Jharkhand",
+    "latitude": 23.66934,
+    "longitude": 86.15161,
+    "query_name": "Bokaro"
+  },
+  {
+    "district": "Deoghar",
+    "state": "Jharkhand",
+    "latitude": 24.48983,
+    "longitude": 86.69902,
+    "query_name": "Deoghar"
+  },
+  {
+    "district": "Raipur",
+    "state": "Chhattisgarh",
+    "latitude": 21.23333,
+    "longitude": 81.63333,
+    "query_name": "Raipur"
+  },
+  {
+    "district": "Bilāspur",
+    "state": "Chhattisgarh",
+    "latitude": 22.08005,
+    "longitude": 82.15543,
+    "query_name": "Bilaspur"
+  },
+  {
+    "district": "Korba",
+    "state": "Chhattisgarh",
+    "latitude": 22.3458,
+    "longitude": 82.69633,
+    "query_name": "Korba"
+  },
+  {
+    "district": "Jagdalpur",
+    "state": "Chhattisgarh",
+    "latitude": 19.08136,
+    "longitude": 82.02131,
+    "query_name": "Jagdalpur"
+  },
+  {
+    "district": "Shimla",
+    "state": "Himachal Pradesh",
+    "latitude": 31.10442,
+    "longitude": 77.16662,
+    "query_name": "Shimla"
+  },
+  {
+    "district": "Dharamshāla",
+    "state": "Uttar Pradesh",
+    "latitude": 27.15979,
+    "longitude": 77.76877,
+    "query_name": "Dharamshala"
+  },
+  {
+    "district": "Solan",
+    "state": "Himachal Pradesh",
+    "latitude": 30.90908,
+    "longitude": 77.10869,
+    "query_name": "Solan"
+  },
+  {
+    "district": "Mandi",
+    "state": "Himachal Pradesh",
+    "latitude": 31.71194,
+    "longitude": 76.93273,
+    "query_name": "Mandi"
+  },
+  {
+    "district": "Kullu",
+    "state": "Madhya Pradesh",
+    "latitude": 24.58219,
+    "longitude": 81.23165,
+    "query_name": "Kullu"
+  },
+  {
+    "district": "Dehradun",
+    "state": "Uttarakhand",
+    "latitude": 30.32443,
+    "longitude": 78.03392,
+    "query_name": "Dehradun"
+  },
+  {
+    "district": "Haridwar",
+    "state": "Uttarakhand",
+    "latitude": 29.94791,
+    "longitude": 78.16025,
+    "query_name": "Haridwar"
+  },
+  {
+    "district": "Roorkee",
+    "state": "Uttarakhand",
+    "latitude": 29.86632,
+    "longitude": 77.89118,
+    "query_name": "Roorkee"
+  },
+  {
+    "district": "Haldwani",
+    "state": "Uttarakhand",
+    "latitude": 29.22254,
+    "longitude": 79.5286,
+    "query_name": "Haldwani"
+  },
+  {
+    "district": "Nainital",
+    "state": "Uttarakhand",
+    "latitude": 29.39743,
+    "longitude": 79.44686,
+    "query_name": "Nainital"
+  },
+  {
+    "district": "Adilabad",
+    "state": "Telangana",
+    "latitude": 19.67203,
+    "longitude": 78.5359,
+    "query_name": "Adilabad"
+  },
+  {
+    "district": "Kottagūdem",
+    "state": "Telangana",
+    "latitude": 17.55106,
+    "longitude": 80.61779,
+    "query_name": "Bhadradri Kothagudem"
+  },
+  {
+    "district": "Hanamkonda",
+    "state": "Telangana",
+    "latitude": 18.01009,
+    "longitude": 79.56936,
+    "query_name": "Hanumakonda"
+  },
+  {
+    "district": "Jagtiāl",
+    "state": "Telangana",
+    "latitude": 18.79473,
+    "longitude": 78.91661,
+    "query_name": "Jagtial"
+  },
+  {
+    "district": "Jangaon",
+    "state": "Telangana",
+    "latitude": 17.72602,
+    "longitude": 79.15236,
+    "query_name": "Jangaon"
+  },
+  {
+    "district": "Bhupalpally",
+    "state": "Telangana",
+    "latitude": 18.42866,
+    "longitude": 79.86385,
+    "query_name": "Jayashankar Bhupalpally"
+  },
+  {
+    "district": "Gadwāl",
+    "state": "Telangana",
+    "latitude": 16.23504,
+    "longitude": 77.79556,
+    "query_name": "Jogulamba Gadwal"
+  },
+  {
+    "district": "Kāmāreddi",
+    "state": "Telangana",
+    "latitude": 18.32001,
+    "longitude": 78.34177,
+    "query_name": "Kamareddy"
+  },
+  {
+    "district": "Asifābād",
+    "state": "Telangana",
+    "latitude": 19.35851,
+    "longitude": 79.28415,
+    "query_name": "Kumuram Bheem Asifabad"
+  },
+  {
+    "district": "Mahbūbābād",
+    "state": "Telangana",
+    "latitude": 17.59728,
+    "longitude": 80.00207,
+    "query_name": "Mahabubabad"
+  },
+  {
+    "district": "Mancherial",
+    "state": "Telangana",
+    "latitude": 18.87074,
+    "longitude": 79.42863,
+    "query_name": "Mancherial"
+  },
+  {
+    "district": "Medak",
+    "state": "Telangana",
+    "latitude": 18.04531,
+    "longitude": 78.26078,
+    "query_name": "Medak"
+  },
+  {
+    "district": "Medchal",
+    "state": "Telangana",
+    "latitude": 17.62972,
+    "longitude": 78.48139,
+    "query_name": "Medchal Malkajgiri"
+  },
+  {
+    "district": "Mulugu",
+    "state": "Telangana",
+    "latitude": 18.191,
+    "longitude": 79.943,
+    "query_name": "Mulugu"
+  },
+  {
+    "district": "Nāgar Karnūl",
+    "state": "Telangana",
+    "latitude": 16.4821,
+    "longitude": 78.32471,
+    "query_name": "Nagarkurnool"
+  },
+  {
+    "district": "Nārāyanpet",
+    "state": "Telangana",
+    "latitude": 16.74799,
+    "longitude": 77.4954,
+    "query_name": "Narayanpet"
+  },
+  {
+    "district": "Nirmal",
+    "state": "Telangana",
+    "latitude": 19.09685,
+    "longitude": 78.34407,
+    "query_name": "Nirmal"
+  },
+  {
+    "district": "Peddapalli",
+    "state": "Telangana",
+    "latitude": 18.61357,
+    "longitude": 79.37442,
+    "query_name": "Peddapalli"
+  },
+  {
+    "district": "Sirsilla",
+    "state": "Telangana",
+    "latitude": 18.38865,
+    "longitude": 78.81048,
+    "query_name": "Rajanna Sircilla"
+  },
+  {
+    "district": "Ibrāhīmpatan",
+    "state": "Telangana",
+    "latitude": 17.19573,
+    "longitude": 78.65101,
+    "query_name": "Rangareddy"
+  },
+  {
+    "district": "Sangāreddi",
+    "state": "Telangana",
+    "latitude": 17.62477,
+    "longitude": 78.08669,
+    "query_name": "Sangareddy"
+  },
+  {
+    "district": "Siddipet",
+    "state": "Telangana",
+    "latitude": 18.10483,
+    "longitude": 78.84858,
+    "query_name": "Siddipet"
+  },
+  {
+    "district": "Suriāpet",
+    "state": "Telangana",
+    "latitude": 17.14054,
+    "longitude": 79.62045,
+    "query_name": "Suryapet"
+  },
+  {
+    "district": "Vikārābād",
+    "state": "Telangana",
+    "latitude": 17.3381,
+    "longitude": 77.90441,
+    "query_name": "Vikarabad"
+  },
+  {
+    "district": "Wanparti",
+    "state": "Telangana",
+    "latitude": 16.36738,
+    "longitude": 78.06889,
+    "query_name": "Wanaparthy"
+  },
+  {
+    "district": "Bhongīr",
+    "state": "Telangana",
+    "latitude": 17.51544,
+    "longitude": 78.88563,
+    "query_name": "Yadadri Bhuvanagiri"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "model": "HistGradientBoostingRegressor",
+  "unit": "quintals per acre",
+  "train_years": "1997-2012",
+  "test_years": "2013-2015",
+  "train_rows": 191360,
+  "test_rows": 23359,
+  "all_india": {
+    "rows": 23359,
+    "model": {
+      "mae": 3.582,
+      "median_error_percent": 13.7
+    },
+    "baseline_recent_5_year": {
+      "mae": 3.767,
+      "median_error_percent": 15.4
+    },
+    "share_inside_low_high_percent": 74.2
+  },
+  "telangana": {
+    "rows": 645,
+    "model": {
+      "mae": 4.824,
+      "median_error_percent": 20.9
+    },
+    "baseline_recent_5_year": {
+      "mae": 5.027,
+      "median_error_percent": 22.0
+    },
+    "share_inside_low_high_percent": 69.8
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "model_name": "GaussianNB",
+  "timestamp_utc": "2026-11-15T04:55:21.719891+00:00",
+  "dataset": {
+    "name": "crop_recommendation.csv",
+    "sha256": "808e1d84a544647f1ab2fdae04f434b1842692d6be09eee18a5c2d43eb78d77c",
+    "rows": 2200,
+    "features": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall"
+    ],
+    "n_classes": 22,
+    "classes": [
+      "apple",
+      "banana",
+      "blackgram",
+      "chickpea",
+      "coconut",
+      "coffee",
+      "cotton",
+      "grapes",
+      "jute",
+      "kidneybeans",
+      "lentil",
+      "maize",
+      "mango",
+      "mothbeans",
+      "mungbean",
+      "muskmelon",
+      "orange",
+      "papaya",
+      "pigeonpeas",
+      "pomegranate",
+      "rice",
+      "watermelon"
+    ],
+    "feature_bounds": {
+      "N": {
+        "min": 0.0,
+        "max": 140.0,
+        "mean": 50.55,
+        "std": 36.92
+      },
+      "P": {
+        "min": 5.0,
+        "max": 145.0,
+        "mean": 53.36,
+        "std": 32.99
+      },
+      "K": {
+        "min": 5.0,
+        "max": 205.0,
+        "mean": 48.15,
+        "std": 50.65
+      },
+      "temperature": {
+        "min": 8.825674745,
+        "max": 43.67549305,
+        "mean": 25.62,
+        "std": 5.06
+      },
+      "humidity": {
+        "min": 14.25803981,
+        "max": 99.98187601,
+        "mean": 71.48,
+        "std": 22.26
+      },
+      "ph": {
+        "min": 3.504752314,
+        "max": 9.93509073,
+        "mean": 6.47,
+        "std": 0.77
+      },
+      "rainfall": {
+        "min": 20.21126747,
+        "max": 298.5601175,
+        "mean": 103.46,
+        "std": 54.96
+      }
+    },
+    "feature_ranges": {
+      "N": 140.0,
+      "P": 140.0,
+      "K": 200.0,
+      "temperature": 34.849818305,
+      "humidity": 85.7238362,
+      "ph": 6.430338416000001,
+      "rainfall": 278.34885003
+    }
+  },
+  "selection_rule": "Highest CV Macro-F1; candidates within 1-std count as tied; tie broken by lowest CV log-loss then highest stability.",
+  "calibration": {
+    "selected_method": "isotonic",
+    "justification": "Isotonic calibration improved both test log-loss (0.0156 -> 0.0141) and ECE (0.0064 -> 0.0036) over raw GaussianNB."
+  },
+  "weather_3_feature_benchmark": [
+    {
+      "model": "HistGradientBoosting",
+      "cv_macro_f1": 0.921,
+      "cv_macro_f1_std": 0.01,
+      "cv_accuracy": 0.9209,
+      "cv_log_loss": 0.4502
+    },
+    {
+      "model": "RandomForest",
+      "cv_macro_f1": 0.9184,
+      "cv_macro_f1_std": 0.0095,
+      "cv_accuracy": 0.9191,
+      "cv_log_loss": 0.3035
+    },
+    {
+      "model": "ExtraTrees",
+      "cv_macro_f1": 0.9147,
+      "cv_macro_f1_std": 0.0125,
+      "cv_accuracy": 0.915,
+      "cv_log_loss": 0.3848
+    },
+    {
+      "model": "GaussianNB",
+      "cv_macro_f1": 0.9104,
+      "cv_macro_f1_std": 0.0083,
+      "cv_accuracy": 0.9105,
+      "cv_log_loss": 0.2316
+    },
+    {
+      "model": "DecisionTree",
+      "cv_macro_f1": 0.9053,
+      "cv_macro_f1_std": 0.015,
+      "cv_accuracy": 0.9055,
+      "cv_log_loss": 3.2655
+    },
+    {
+      "model": "KNeighbors",
+      "cv_macro_f1": 0.8759,
+      "cv_macro_f1_std": 0.0134,
+      "cv_accuracy": 0.8786,
+      "cv_log_loss": 1.0905
+    },
+    {
+      "model": "SVC",
+      "cv_macro_f1": 0.8573,
+      "cv_macro_f1_std": 0.0086,
+      "cv_accuracy": 0.8614,
+      "cv_log_loss": 0.3944
+    },
+    {
+      "model": "LogisticRegression",
+      "cv_macro_f1": 0.7436,
+      "cv_macro_f1_std": 0.0168,
+      "cv_accuracy": 0.7532,
+      "cv_log_loss": 1.0166
+    }
+  ],
+  "weather_3_feature_selection_rationale": "HistGradientBoosting (92.10%), RandomForest (91.84%), and ExtraTrees (91.47%) tied within 1-std of top Macro-F1. RandomForest selected on tie-break by lowest CV log-loss (0.3035 vs 0.4502 and 0.3848).",
+  "benchmark_models": [
+    {
+      "model_name": "RandomForest",
+      "cv_accuracy_mean": 0.99375,
+      "cv_accuracy_std": 0.006066521734108723,
+      "cv_macro_f1_mean": 0.9937033460856128,
+      "cv_macro_f1_std": 0.006139964809894294,
+      "cv_weighted_f1_mean": 0.9937033460856128,
+      "cv_weighted_f1_std": 0.006139964809894294,
+      "cv_log_loss_mean": 0.059559000182973956,
+      "cv_log_loss_std": 0.005403616756942165,
+      "test_accuracy": 0.9954545454545455,
+      "test_macro_f1": 0.9954517027687758,
+      "test_weighted_f1": 0.9954517027687759,
+      "test_log_loss": 0.05038941727979606,
+      "cv_time_sec": 2.44
+    },
+    {
+      "model_name": "ExtraTrees",
+      "cv_accuracy_mean": 0.99375,
+      "cv_accuracy_std": 0.0033130408493439313,
+      "cv_macro_f1_mean": 0.9937166363479543,
+      "cv_macro_f1_std": 0.00333792738157235,
+      "cv_weighted_f1_mean": 0.9937166363479543,
+      "cv_weighted_f1_std": 0.00333792738157235,
+      "cv_log_loss_mean": 0.10678121735533422,
+      "cv_log_loss_std": 0.003965548063589073,
+      "test_accuracy": 0.9954545454545455,
+      "test_macro_f1": 0.9954517027687758,
+      "test_weighted_f1": 0.9954517027687759,
+      "test_log_loss": 0.09902144461513626,
+      "cv_time_sec": 2.21
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "cv_accuracy_mean": 0.9920454545454545,
+      "cv_accuracy_std": 0.004175266607016763,
+      "cv_macro_f1_mean": 0.9920516489720388,
+      "cv_macro_f1_std": 0.00416073828190068,
+      "cv_weighted_f1_mean": 0.9920516489720388,
+      "cv_weighted_f1_std": 0.00416073828190068,
+      "cv_log_loss_mean": 0.04657044022948279,
+      "cv_log_loss_std": 0.029203654729456702,
+      "test_accuracy": 0.9886363636363636,
+      "test_macro_f1": 0.9887140603174874,
+      "test_weighted_f1": 0.9887140603174877,
+      "test_log_loss": 0.041492308371040704,
+      "cv_time_sec": 47.16
+    },
+    {
+      "model_name": "DecisionTree",
+      "cv_accuracy_mean": 0.9852272727272728,
+      "cv_accuracy_std": 0.006818181818181797,
+      "cv_macro_f1_mean": 0.9852091419492812,
+      "cv_macro_f1_std": 0.006809619162554993,
+      "cv_weighted_f1_mean": 0.9852091419492812,
+      "cv_weighted_f1_std": 0.006809619162554993,
+      "cv_log_loss_mean": 0.5102319240157476,
+      "cv_log_loss_std": 0.23549165723802737,
+      "test_accuracy": 0.9795454545454545,
+      "test_macro_f1": 0.9794231513743707,
+      "test_weighted_f1": 0.979423151374371,
+      "test_log_loss": 0.7064749717141039,
+      "cv_time_sec": 0.42
+    },
+    {
+      "model_name": "LogisticRegression",
+      "cv_accuracy_mean": 0.9681818181818181,
+      "cv_accuracy_std": 0.006577180058403534,
+      "cv_macro_f1_mean": 0.9678236006626216,
+      "cv_macro_f1_std": 0.006765232166249332,
+      "cv_weighted_f1_mean": 0.9678236006626216,
+      "cv_weighted_f1_std": 0.006765232166249332,
+      "cv_log_loss_mean": 0.23648416311725237,
+      "cv_log_loss_std": 0.01707058017615589,
+      "test_accuracy": 0.9727272727272728,
+      "test_macro_f1": 0.9724640256149183,
+      "test_weighted_f1": 0.9724640256149185,
+      "test_log_loss": 0.19982578917713759,
+      "cv_time_sec": 0.89
+    },
+    {
+      "model_name": "SVC",
+      "cv_accuracy_mean": 0.9789772727272726,
+      "cv_accuracy_std": 0.010258789821174896,
+      "cv_macro_f1_mean": 0.9788025126741349,
+      "cv_macro_f1_std": 0.0106237591310153,
+      "cv_weighted_f1_mean": 0.9788025126741349,
+      "cv_weighted_f1_std": 0.0106237591310153,
+      "cv_log_loss_mean": 0.18876705251500345,
+      "cv_log_loss_std": 0.004994336665061587,
+      "test_accuracy": 0.9840909090909091,
+      "test_macro_f1": 0.9840381050638686,
+      "test_weighted_f1": 0.9840381050638686,
+      "test_log_loss": 0.13957263509605597,
+      "cv_time_sec": 2.04
+    },
+    {
+      "model_name": "KNeighbors",
+      "cv_accuracy_mean": 0.965340909090909,
+      "cv_accuracy_std": 0.012106406677649138,
+      "cv_macro_f1_mean": 0.9650112202843848,
+      "cv_macro_f1_std": 0.012438852654645446,
+      "cv_weighted_f1_mean": 0.9650112202843848,
+      "cv_weighted_f1_std": 0.012438852654645446,
+      "cv_log_loss_mean": 0.18707583576314218,
+      "cv_log_loss_std": 0.11581317441748752,
+      "test_accuracy": 0.9795454545454545,
+      "test_macro_f1": 0.9792832328133997,
+      "test_weighted_f1": 0.9792832328133997,
+      "test_log_loss": 0.13287236299474084,
+      "cv_time_sec": 0.17
+    },
+    {
+      "model_name": "GaussianNB",
+      "cv_accuracy_mean": 0.9948863636363636,
+      "cv_accuracy_std": 0.004175266607016787,
+      "cv_macro_f1_mean": 0.9948713284300658,
+      "cv_macro_f1_std": 0.004192097445921013,
+      "cv_weighted_f1_mean": 0.9948713284300658,
+      "cv_weighted_f1_std": 0.004192097445921013,
+      "cv_log_loss_mean": 0.015756003042613854,
+      "cv_log_loss_std": 0.00883067565904302,
+      "test_accuracy": 0.9954545454545455,
+      "test_macro_f1": 0.9954431533378901,
+      "test_weighted_f1": 0.9954431533378901,
+      "test_log_loss": 0.015648238352077237,
+      "cv_time_sec": 0.13
+    }
+  ],
+  "calibration_comparison": [
+    {
+      "model": "RandomForest",
+      "variant": "Raw",
+      "log_loss": 0.0504,
+      "ece": 0.0376,
+      "max_prob_extreme": 0.56
+    },
+    {
+      "model": "RandomForest",
+      "variant": "Sigmoid",
+      "log_loss": 0.0846,
+      "ece": 0.0696,
+      "max_prob_extreme": 0.8802
+    },
+    {
+      "model": "RandomForest",
+      "variant": "Isotonic",
+      "log_loss": 0.0195,
+      "ece": 0.0061,
+      "max_prob_extreme": 0.8142
+    },
+    {
+      "model": "ExtraTrees",
+      "variant": "Raw",
+      "log_loss": 0.099,
+      "ece": 0.0797,
+      "max_prob_extreme": 0.54
+    },
+    {
+      "model": "ExtraTrees",
+      "variant": "Sigmoid",
+      "log_loss": 0.0854,
+      "ece": 0.0726,
+      "max_prob_extreme": 0.6752
+    },
+    {
+      "model": "ExtraTrees",
+      "variant": "Isotonic",
+      "log_loss": 0.0164,
+      "ece": 0.0087,
+      "max_prob_extreme": 0.7201
+    },
+    {
+      "model": "GaussianNB",
+      "variant": "Raw",
+      "log_loss": 0.0156,
+      "ece": 0.0064,
+      "max_prob_extreme": 1.0
+    },
+    {
+      "model": "GaussianNB",
+      "variant": "Sigmoid",
+      "log_loss": 0.0858,
+      "ece": 0.064,
+      "max_prob_extreme": 0.9345
+    },
+    {
+      "model": "GaussianNB",
+      "variant": "Isotonic",
+      "log_loss": 0.0141,
+      "ece": 0.0036,
+      "max_prob_extreme": 1.0
+    }
+  ],
+  "stability_analysis": {
+    "one_variable_at_a_time": {
+      "+/-5%": {
+        "N": {
+          "stability_pct": 99.66,
+          "flip_rate_pct": 0.34
+        },
+        "P": {
+          "stability_pct": 99.43,
+          "flip_rate_pct": 0.57
+        },
+        "K": {
+          "stability_pct": 98.64,
+          "flip_rate_pct": 1.36
+        },
+        "temperature": {
+          "stability_pct": 99.66,
+          "flip_rate_pct": 0.34
+        },
+        "humidity": {
+          "stability_pct": 98.3,
+          "flip_rate_pct": 1.7
+        },
+        "ph": {
+          "stability_pct": 99.32,
+          "flip_rate_pct": 0.68
+        },
+        "rainfall": {
+          "stability_pct": 94.09,
+          "flip_rate_pct": 5.91
+        }
+      },
+      "+/-10%": {
+        "N": {
+          "stability_pct": 99.32,
+          "flip_rate_pct": 0.68
+        },
+        "P": {
+          "stability_pct": 98.41,
+          "flip_rate_pct": 1.59
+        },
+        "K": {
+          "stability_pct": 78.86,
+          "flip_rate_pct": 21.14
+        },
+        "temperature": {
+          "stability_pct": 97.5,
+          "flip_rate_pct": 2.5
+        },
+        "humidity": {
+          "stability_pct": 88.98,
+          "flip_rate_pct": 11.02
+        },
+        "ph": {
+          "stability_pct": 96.48,
+          "flip_rate_pct": 3.52
+        },
+        "rainfall": {
+          "stability_pct": 75.68,
+          "flip_rate_pct": 24.32
+        }
+      }
+    },
+    "all_variables_joint": {
+      "+/-5%": {
+        "stability_pct": 96.55,
+        "flip_rate_pct": 3.45
+      },
+      "+/-10%": {
+        "stability_pct": 78.68,
+        "flip_rate_pct": 21.32
+      }
+    },
+    "per_crop_stability": {
+      "apple": 100.0,
+      "banana": 100.0,
+      "blackgram": 90.0,
+      "chickpea": 100.0,
+      "coconut": 100.0,
+      "coffee": 100.0,
+      "cotton": 100.0,
+      "grapes": 100.0,
+      "jute": 97.0,
+      "kidneybeans": 100.0,
+      "lentil": 79.0,
+      "maize": 98.0,
+      "mango": 97.0,
+      "mothbeans": 99.0,
+      "mungbean": 100.0,
+      "muskmelon": 93.0,
+      "orange": 98.0,
+      "papaya": 99.0,
+      "pigeonpeas": 99.0,
+      "pomegranate": 92.0,
+      "rice": 86.0,
+      "watermelon": 100.0
+    }
+  },
+  "ood_evaluation": {
+    "full_7_features": {
+      "held_out_flagged_pct": 4.090909090909091,
+      "extreme_flagged_pct": 100.0
+    },
+    "weather_3_features": {
+      "held_out_flagged_pct": 2.9545454545454546,
+      "extreme_flagged_pct": 100.0
+    }
+  },
+  "class_metrics": [
+    {
+      "crop": "apple",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "banana",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "blackgram",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "chickpea",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "coconut",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "coffee",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "cotton",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "grapes",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "jute",
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1_score": 0.9524,
+      "support": 20
+    },
+    {
+      "crop": "kidneybeans",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "lentil",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1_score": 0.9744,
+      "support": 20
+    },
+    {
+      "crop": "maize",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "mango",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "mothbeans",
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1_score": 0.9756,
+      "support": 20
+    },
+    {
+      "crop": "mungbean",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "muskmelon",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "orange",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "papaya",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "pigeonpeas",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "pomegranate",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    },
+    {
+      "crop": "rice",
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1_score": 0.9474,
+      "support": 20
+    },
+    {
+      "crop": "watermelon",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 20
+    }
+  ],
+  "confused_pairs": [
+    {
+      "true_crop": "lentil",
+      "predicted_crop": "mothbeans",
+      "count": 1
+    },
+    {
+      "true_crop": "rice",
+      "predicted_crop": "jute",
+      "count": 2
+    }
+  ],
+  "decision_thresholds": {
+    "prob_threshold_95": 0.2,
+    "gap_threshold_95": 0.05,
+    "high_conf_prob": 0.7,
+    "high_conf_gap": 0.3,
+    "med_conf_prob": 0.4,
+    "med_conf_gap": 0.1
+  }
+}
